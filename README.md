@@ -1,6 +1,10 @@
 # StudyFlow
 
+<<<<<<< HEAD
 Assignment and Lab
+=======
+Assignment and Lab Tracker....123
+>>>>>>> feature-dashboard
 
 ## Description
 
